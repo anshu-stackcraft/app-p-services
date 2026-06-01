@@ -1,0 +1,65 @@
+﻿// Theme tokens – Apple HIG Design System
+export const Colors = {
+  primary:       '#D946EF',
+  success:       '#34C759',
+  danger:        '#FF3B30',
+  warning:       '#FB923C',
+  purple:        '#C026D3',
+  pink:          '#EC4899',
+  indigo:        '#FF8A5B',
+  teal:          '#30B0C7',
+  yellow:        '#FACC15',
+  gray:          '#A19185',
+  primaryDark:   '#0A84FF',
+  successDark:   '#30D158',
+  dangerDark:    '#FF453A',
+  warningDark:   '#FF9F0A',
+  purpleDark:    '#BF5AF2',
+  pinkDark:      '#FF375F',
+  indigoDark:    '#5E5CE6',
+  tealDark:      '#40C8E0',
+  yellowDark:    '#FFD60A',
+  bg:            '#FFF8F3',
+  card:          '#FFFFFF',
+  surface:       '#FFF1E8',
+  border:        '#F1DDD2',
+  textPrimary:   '#241F1B',
+  textSecondary: '#4D433C',
+  textTertiary:  '#7C6F65',
+  textPlaceholder:'#A19185',
+  white:         '#FFFFFF',
+  black:         '#000000',
+} as const;
+
+export type ColorKey = keyof typeof Colors;
+
+export const Shadow = {
+  sm: {
+    shadowColor: '#000' as const,
+    shadowOffset: { width: 0, height: 2 } as const,
+    shadowOpacity: 0.06,
+    shadowRadius: 8,
+    elevation: 3,
+  },
+  md: {
+    shadowColor: '#000' as const,
+    shadowOffset: { width: 0, height: 4 } as const,
+    shadowOpacity: 0.08,
+    shadowRadius: 20,
+    elevation: 6,
+  },
+  lg: {
+    shadowColor: '#000' as const,
+    shadowOffset: { width: 0, height: 8 } as const,
+    shadowOpacity: 0.12,
+    shadowRadius: 40,
+    elevation: 12,
+  },
+  blue: {
+    shadowColor: '#D946EF' as const,
+    shadowOffset: { width: 0, height: 6 } as const,
+    shadowOpacity: 0.3,
+    shadowRadius: 20,
+    elevation: 8,
+  },
+} as const;
